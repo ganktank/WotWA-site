@@ -1,0 +1,16 @@
+# Never commit secrets
+.env
+.env.local
+.env.production
+.env.*.local
+*_API_Key*
+*_api_key*
+*-api-key*
+*.key
+secrets.*
+credentials.*
+
+# Dependencies
+node_modules/
+.npm
+.yarn-ca

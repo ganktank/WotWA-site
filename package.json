@@ -1,0 +1,13 @@
+{
+  "name": "wotwa-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Witches of the Wild Academy landing page + email signup endpoint",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "resend": "^4.0.0"
+  }
+}
